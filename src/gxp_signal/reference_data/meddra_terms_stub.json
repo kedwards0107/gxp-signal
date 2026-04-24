@@ -1,0 +1,31 @@
+{
+  "version": "stub-27.1",
+  "description": "Reference stub for evaluation use. The production database includes 40+ preferred terms across 26 SOCs with full lay-term mappings. Contact kevin@gxpsignal.com for production access.",
+  "system_organ_classes": [
+    "Cardiac disorders",
+    "Gastrointestinal disorders",
+    "Nervous system disorders",
+    "Skin and subcutaneous tissue disorders",
+    "General disorders and administration site conditions"
+  ],
+  "common_preferred_terms": {
+    "Headache": {"soc": "Nervous system disorders", "code": "10019211"},
+    "Nausea": {"soc": "Gastrointestinal disorders", "code": "10028813"},
+    "Vomiting": {"soc": "Gastrointestinal disorders", "code": "10047700"},
+    "Diarrhoea": {"soc": "Gastrointestinal disorders", "code": "10012735"},
+    "Rash": {"soc": "Skin and subcutaneous tissue disorders", "code": "10037844"},
+    "Pruritus": {"soc": "Skin and subcutaneous tissue disorders", "code": "10037087"},
+    "Tachycardia": {"soc": "Cardiac disorders", "code": "10043071"},
+    "Bradycardia": {"soc": "Cardiac disorders", "code": "10006093"},
+    "Dizziness": {"soc": "Nervous system disorders", "code": "10013573"},
+    "Fatigue": {"soc": "General disorders and administration site conditions", "code": "10016256"}
+  },
+  "seriousness_criteria": [
+    "Results in death",
+    "Is life-threatening",
+    "Requires inpatient hospitalisation or prolongation of existing hospitalisation",
+    "Results in persistent or significant disability/incapacity",
+    "Is a congenital anomaly/birth defect",
+    "Is a medically important event or reaction"
+  ]
+}

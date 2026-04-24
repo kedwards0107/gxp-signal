@@ -1,0 +1,83 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gxp-signal"
+version = "0.1.0"
+description = "Pharma AI compliance SDK — task classification, GxP audit logging, quality validation, and routing advice"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [
+    {name = "Kevin C. Edwards", email = "kevin@gxpsignal.com"}
+]
+keywords = [
+    "pharma",
+    "pharmaceutical",
+    "ai-governance",
+    "compliance",
+    "regulatory",
+    "fda",
+    "ema",
+    "21-cfr-part-11",
+    "eu-ai-act",
+    "ich",
+    "meddra",
+    "audit-trail",
+    "gxp",
+    "llm",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "pydantic>=2.0",
+    "sqlalchemy>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Homepage = "https://gxpsignal.com"
+Documentation = "https://gxpsignal.com"
+Repository = "https://github.com/kedwards0107/GxP_Signal"
+Issues = "https://github.com/kedwards0107/GxP_Signal/issues"
+
+[project.optional-dependencies]
+anthropic = ["anthropic"]
+openai = ["openai"]
+postgres = ["psycopg2-binary>=2.9"]
+pdf = ["reportlab>=4.0"]
+dashboard = ["streamlit>=1.0"]
+all = [
+    "anthropic",
+    "openai",
+    "psycopg2-binary>=2.9",
+    "reportlab>=4.0",
+    "streamlit>=1.0",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff",
+    "mypy",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gxp_signal"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

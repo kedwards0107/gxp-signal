@@ -1,0 +1,28 @@
+{
+  "version": "stub-2026-04",
+  "_note": "Reference stub for evaluation use. The production index covers the full Module 1-5 hierarchy with all subsections. Contact kevin@gxpsignal.com for production access.",
+  "modules": {
+    "1": {"title": "Administrative and Prescribing Information", "regional": true},
+    "2": {
+      "title": "Common Technical Document Summaries",
+      "sections": {
+        "2.3": "Quality Overall Summary",
+        "2.4": "Nonclinical Overview",
+        "2.5": "Clinical Overview",
+        "2.6": "Nonclinical Written and Tabulated Summaries",
+        "2.7": "Clinical Summary"
+      }
+    },
+    "3": {
+      "title": "Quality",
+      "sections": {
+        "3.2.S": "Drug Substance",
+        "3.2.P": "Drug Product",
+        "3.2.A": "Appendices",
+        "3.2.R": "Regional Information"
+      }
+    },
+    "4": {"title": "Nonclinical Study Reports"},
+    "5": {"title": "Clinical Study Reports"}
+  }
+}

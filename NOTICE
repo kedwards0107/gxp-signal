@@ -1,0 +1,67 @@
+GxP Signal — Pharma AI Compliance SDK
+Copyright (c) 2025-2026 Kevin C. Edwards
+
+Licensed under the Apache License, Version 2.0 (the "License").
+You may not use this file except in compliance with the License.
+You may obtain a copy of the License at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+================================================================================
+SCOPE OF THIS DISTRIBUTION
+================================================================================
+
+This distribution includes a reference implementation of the GxP Signal
+pharma AI compliance SDK, provided under the Apache 2.0 license for
+evaluation and proof-of-concept use. The reference implementation includes
+a stub classification taxonomy and reduced reference data sets for ICH
+guidelines, MedDRA terminology, and CTD structure.
+
+The production classification taxonomy, the full ICH/MedDRA/CTD reference
+data, the claim-level provenance capabilities, the inspection-ready PDF
+report templates, and the operations dashboard remain the proprietary
+intellectual property of Kevin C. Edwards and are NOT licensed under
+Apache 2.0. These components are distributed separately to commercial
+customers under a commercial license.
+
+For production access, contact: kevin@gxpsignal.com
+
+================================================================================
+COMPONENTS INCLUDED IN THIS DISTRIBUTION (Apache 2.0)
+================================================================================
+
+- Pharma task classifier (with reference taxonomy at ~30% accuracy)
+- Append-only audit engine with SHA-256 integrity verification
+- Database schemas (Pydantic + SQLAlchemy)
+- Quality validators (with reference indices for ICH, MedDRA, CTD)
+- Risk-stratified routing advisor
+- Security scanning (prompt injection, PII/PHI)
+- Pipeline orchestration
+- Direct API adapters for Anthropic and OpenAI
+- CSV and JSON exports
+- Configuration management
+
+================================================================================
+COMPONENTS NOT INCLUDED IN THIS DISTRIBUTION (Commercial)
+================================================================================
+
+- Production classification taxonomy (92.7% accuracy on 1,002 validated
+  pharma prompts; 7 task categories; 33 sub-tasks; full disambiguation
+  rules)
+- Full ICH guideline index (50+ guidelines with comprehensive keyword
+  vocabularies)
+- Full MedDRA preferred term database (40+ preferred terms across
+  26 system organ classes with lay-term mappings)
+- Full CTD module structure (complete Module 1-5 hierarchy)
+- Claim-level provenance feature (evidence chain attribution)
+- Inspection-ready PDF report templates
+- Streamlit operations dashboard
+
+For commercial access to these components, contact:
+kevin@gxpsignal.com or visit https://gxpsignal.com.

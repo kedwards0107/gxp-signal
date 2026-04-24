@@ -1,0 +1,16 @@
+{
+  "version": "stub-2026-04",
+  "_note": "Reference stub for evaluation use. The production index covers 50+ ICH guidelines with full keyword vocabularies. Contact kevin@gxpsignal.com for production access.",
+  "guidelines": {
+    "Q1A": {"title": "Stability Testing of New Drug Substances and Products", "category": "Quality", "keywords": ["stability", "long-term", "accelerated"]},
+    "Q3D": {"title": "Elemental Impurities", "category": "Quality", "keywords": ["elemental impurity", "PDE", "risk assessment"]},
+    "Q8": {"title": "Pharmaceutical Development", "category": "Quality", "keywords": ["pharmaceutical development", "quality by design", "QbD"]},
+    "Q9": {"title": "Quality Risk Management", "category": "Quality", "keywords": ["risk management", "FMEA", "risk assessment"]},
+    "Q10": {"title": "Pharmaceutical Quality System", "category": "Quality", "keywords": ["quality system", "PQS", "CAPA"]},
+    "E6": {"title": "Good Clinical Practice", "category": "Efficacy", "keywords": ["GCP", "clinical trial", "investigator"]},
+    "E9": {"title": "Statistical Principles for Clinical Trials", "category": "Efficacy", "keywords": ["statistical principles", "primary endpoint", "intent-to-treat"]},
+    "E2A": {"title": "Clinical Safety Data Management", "category": "Efficacy", "keywords": ["adverse event", "serious", "unexpected"]},
+    "M4": {"title": "Common Technical Document", "category": "Multidisciplinary", "keywords": ["CTD", "common technical document", "module"]},
+    "M7": {"title": "Mutagenic Impurities", "category": "Multidisciplinary", "keywords": ["mutagenic impurity", "DNA reactive", "TTC"]}
+  }
+}
